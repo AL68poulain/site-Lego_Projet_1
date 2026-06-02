@@ -1,0 +1,911 @@
+[
+    {
+        "set_num": "75444-1",
+        "name": "AT-RT Attack",
+        "year": 2026,
+        "num_parts": 297,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75444-1/168529.jpg"
+    },
+    {
+        "set_num": "75441-1",
+        "name": "Venator-Class Attack Cruiser",
+        "year": 2026,
+        "num_parts": 643,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75441-1/163877.jpg"
+    },
+    {
+        "set_num": "75423-1",
+        "name": "Luke's Red Five X-wing",
+        "year": 2026,
+        "num_parts": 581,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75423-1/166595.jpg"
+    },
+    {
+        "set_num": "75422-1",
+        "name": "Yoda's Hut and Jedi Training",
+        "year": 2026,
+        "num_parts": 440,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75422-1/167612.jpg"
+    },
+    {
+        "set_num": "75440-1",
+        "name": "AT-AT",
+        "year": 2026,
+        "num_parts": 525,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75440-1/163880.jpg"
+    },
+    {
+        "set_num": "30728-1",
+        "name": "The Razor Crest Mini-Build",
+        "year": 2026,
+        "num_parts": 74,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/30728-1/170303.jpg"
+    },
+    {
+        "set_num": "75458-1",
+        "name": "Imperial Remnant AT-RT Driver Helmet",
+        "year": 2026,
+        "num_parts": 774,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75458-1/173353.jpg"
+    },
+    {
+        "set_num": "75439-1",
+        "name": "Darth Vader Bust",
+        "year": 2026,
+        "num_parts": 349,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75439-1/170276.jpg"
+    },
+    {
+        "set_num": "75446-1",
+        "name": "Grogu (Mandalorian Apprentice)",
+        "year": 2026,
+        "num_parts": 1200,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75446-1/168587.jpg"
+    },
+    {
+        "set_num": "75447-1",
+        "name": "The Razor Crest",
+        "year": 2026,
+        "num_parts": 930,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75447-1/168515.jpg"
+    },
+    {
+        "set_num": "75451-1",
+        "name": "Hutt Palace Sentry Droid Showdown",
+        "year": 2026,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75451-1/171843.jpg"
+    },
+    {
+        "set_num": "75448-1",
+        "name": "Clone Shock Trooper Mech",
+        "year": 2026,
+        "num_parts": 151,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75448-1/164363.jpg"
+    },
+    {
+        "set_num": "75425-1",
+        "name": "Mos Eisley Cantina",
+        "year": 2026,
+        "num_parts": 666,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75425-1/167582.jpg"
+    },
+    {
+        "set_num": "75426-1",
+        "name": "Millennium Falcon",
+        "year": 2026,
+        "num_parts": 885,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75426-1/167561.jpg"
+    },
+    {
+        "set_num": "L0002234-1",
+        "name": "Anakin Skywalker",
+        "year": 2026,
+        "num_parts": 6,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/l0002234-1/173503.jpg"
+    },
+    {
+        "set_num": "L0002233-1",
+        "name": "Phase 2 Clone Pilot",
+        "year": 2026,
+        "num_parts": 5,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/l0002233-1/169129.jpg"
+    },
+    {
+        "set_num": "L0002232-1",
+        "name": "Night Trooper",
+        "year": 2026,
+        "num_parts": 5,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/l0002232-1/173504.jpg"
+    },
+    {
+        "set_num": "L0002235-1",
+        "name": "Commando Droid",
+        "year": 2026,
+        "num_parts": 6,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/l0002235-1/173502.jpg"
+    },
+    {
+        "set_num": "L0002245-1",
+        "name": "Jango Fett",
+        "year": 2026,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/l0002245-1/173396.jpg"
+    },
+    {
+        "set_num": "75454-1",
+        "name": "Imperial Remnant AT-AT with INT-4",
+        "year": 2026,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75454-1/174530.jpg"
+    },
+    {
+        "set_num": "951414-1",
+        "name": "Jango Fett",
+        "year": 2026,
+        "num_parts": 8,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/951414-1/174189.jpg"
+    },
+    {
+        "set_num": "75416-1",
+        "name": "Chopper (C1-10P) Astromech Droid",
+        "year": 2025,
+        "num_parts": 1039,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75416-1/154252.jpg"
+    },
+    {
+        "set_num": "912510-1",
+        "name": "Droideka",
+        "year": 2025,
+        "num_parts": 30,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912510-1/161036.jpg"
+    },
+    {
+        "set_num": "75405-1",
+        "name": "Home One Starcruiser",
+        "year": 2025,
+        "num_parts": 559,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75405-1/148910.jpg"
+    },
+    {
+        "set_num": "75403-1",
+        "name": "Grogu with Hover Pram",
+        "year": 2025,
+        "num_parts": 1048,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75403-1/148930.jpg"
+    },
+    {
+        "set_num": "75435-1",
+        "name": "Battle of Felucia Separatist MTT",
+        "year": 2025,
+        "num_parts": 976,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75435-1/158323.jpg"
+    },
+    {
+        "set_num": "912503-1",
+        "name": "Imperial Commando",
+        "year": 2025,
+        "num_parts": 7,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912503-1/152727.jpg"
+    },
+    {
+        "set_num": "75431-1",
+        "name": "327th Star Corps Clone Troopers Battle Pack",
+        "year": 2025,
+        "num_parts": 258,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75431-1/158477.jpg"
+    },
+    {
+        "set_num": "912504-1",
+        "name": "Praetorian Guard",
+        "year": 2025,
+        "num_parts": 9,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912504-1/153572.jpg"
+    },
+    {
+        "set_num": "912507-1",
+        "name": "Luke Skywalker",
+        "year": 2025,
+        "num_parts": 2,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912507-1/157939.jpg"
+    },
+    {
+        "set_num": "75406-1",
+        "name": "Kylo Ren's Command Shuttle",
+        "year": 2025,
+        "num_parts": 387,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75406-1/154241.jpg"
+    },
+    {
+        "set_num": "75411-1",
+        "name": "Darth Maul Mech",
+        "year": 2025,
+        "num_parts": 143,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75411-1/155669.jpg"
+    },
+    {
+        "set_num": "75415-1",
+        "name": "Kylo Ren Helmet",
+        "year": 2025,
+        "num_parts": 529,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75415-1/154233.jpg"
+    },
+    {
+        "set_num": "912505-1",
+        "name": "Juggernaut",
+        "year": 2025,
+        "num_parts": 65,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912505-1/154341.jpg"
+    },
+    {
+        "set_num": "912506-1",
+        "name": "TIE Defender",
+        "year": 2025,
+        "num_parts": 44,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912506-1/157938.jpg"
+    },
+    {
+        "set_num": "472518-1",
+        "name": "Ahsoka Tano",
+        "year": 2025,
+        "num_parts": 8,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/472518-1/158211.jpg"
+    },
+    {
+        "set_num": "912508-1",
+        "name": "The Mandalorian",
+        "year": 2025,
+        "num_parts": 7,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912508-1/160016.jpg"
+    },
+    {
+        "set_num": "6596072-1",
+        "name": "Star Wars Celebration Japan 2025 Promotional Tile",
+        "year": 2025,
+        "num_parts": 1,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/6596072-1/156564.jpg"
+    },
+    {
+        "set_num": "75428-1",
+        "name": "Battle Droid with STAP",
+        "year": 2025,
+        "num_parts": 1088,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75428-1/155880.jpg"
+    },
+    {
+        "set_num": "66804-1",
+        "name": "Star Wars: The Clone Wars & The Mandalorian Gift Set",
+        "year": 2025,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/66804-1/158781.jpg"
+    },
+    {
+        "set_num": "912513-1",
+        "name": "Jango Fett's Starship",
+        "year": 2025,
+        "num_parts": 38,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912513-1/163951.jpg"
+    },
+    {
+        "set_num": "75413-1",
+        "name": "Republic Juggernaut",
+        "year": 2025,
+        "num_parts": 816,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75413-1/158298.jpg"
+    },
+    {
+        "set_num": "75433-1",
+        "name": "Jango Fett's Starship",
+        "year": 2025,
+        "num_parts": 707,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75433-1/158268.jpg"
+    },
+    {
+        "set_num": "75434-1",
+        "name": "K-2SO",
+        "year": 2025,
+        "num_parts": 845,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75434-1/154355.jpg"
+    },
+    {
+        "set_num": "912509-1",
+        "name": "Darth Maul",
+        "year": 2025,
+        "num_parts": 7,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912509-1/159935.jpg"
+    },
+    {
+        "set_num": "912511-1",
+        "name": "Clone Shock Trooper",
+        "year": 2025,
+        "num_parts": 6,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912511-1/161656.jpg"
+    },
+    {
+        "set_num": "75401-1",
+        "name": "Ahsoka's Jedi Interceptor",
+        "year": 2025,
+        "num_parts": 290,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75401-1/148962.jpg"
+    },
+    {
+        "set_num": "75396-1",
+        "name": "Desert Skiff & Sarlacc Pit",
+        "year": 2024,
+        "num_parts": 565,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75396-1/142249.jpg"
+    },
+    {
+        "set_num": "6523825-1",
+        "name": "Naboo Fighter",
+        "year": 2024,
+        "num_parts": 45,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/6523825-1/140391.jpg"
+    },
+    {
+        "set_num": "75388-1",
+        "name": "Jedi Bob's Starfighter",
+        "year": 2024,
+        "num_parts": 305,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75388-1/143181.jpg"
+    },
+    {
+        "set_num": "75394-1",
+        "name": "Imperial Star Destroyer",
+        "year": 2024,
+        "num_parts": 1555,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/75394-1/140420.jpg"
+    },
+    {
+        "set_num": "912409-1",
+        "name": "Clone Trooper",
+        "year": 2024,
+        "num_parts": 5,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/912409-1/144076.jpg"
+    },
+    {
+        "set_num": "0003977811-1",
+        "name": "Ninjago: Book of Adventures",
+        "year": 2022,
+        "num_parts": 1,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/0003977811-1/136318.jpg"
+    },
+    {
+        "set_num": "001-1",
+        "name": "Gears",
+        "year": 1965,
+        "num_parts": 43,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/001-1/11530.jpg"
+    },
+    {
+        "set_num": "0012-1",
+        "name": "Space Mini-Figures",
+        "year": 1979,
+        "num_parts": 12,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/0012-1/1831.jpg"
+    },
+    {
+        "set_num": "0014-1",
+        "name": "Space Mini-Figures",
+        "year": 1982,
+        "num_parts": 2,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/0014-1/2003.jpg"
+    },
+    {
+        "set_num": "0016-1",
+        "name": "Castle Mini Figures",
+        "year": 1979,
+        "num_parts": 15,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/0016-1/9284.jpg"
+    },
+    {
+        "set_num": "002-1",
+        "name": "4.5V Samsonite Gears Motor Set",
+        "year": 1965,
+        "num_parts": 3,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/002-1/3643.jpg"
+    },
+    {
+        "set_num": "004-1",
+        "name": "Master Builder Set",
+        "year": 1966,
+        "num_parts": 817,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/004-1/135654.jpg"
+    },
+    {
+        "set_num": "005-2",
+        "name": "Discovery Set",
+        "year": 1967,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/005-2/3983.jpg"
+    },
+    {
+        "set_num": "010-1",
+        "name": "Basic Building Set in Cardboard",
+        "year": 1965,
+        "num_parts": 57,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/010-1/11511.jpg"
+    },
+    {
+        "set_num": "010-2",
+        "name": "Pre-School Set",
+        "year": 1973,
+        "num_parts": 18,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/010-2/122083.jpg"
+    },
+    {
+        "set_num": "01-2",
+        "name": "Bulldozer Chain Links",
+        "year": 1982,
+        "num_parts": 50,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/01-2/119037.jpg"
+    },
+    {
+        "set_num": "02-1",
+        "name": "Extra Large Tires & Hubs",
+        "year": 1982,
+        "num_parts": 4,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/02-1/119045.jpg"
+    },
+    {
+        "set_num": "021-1",
+        "name": "Wheel Set",
+        "year": 1966,
+        "num_parts": 183,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/021-1/4000.jpg"
+    },
+    {
+        "set_num": "022-2",
+        "name": "Doll Furniture",
+        "year": 1965,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/022-2/135656.jpg"
+    },
+    {
+        "set_num": "028-1",
+        "name": "Nursery Furniture",
+        "year": 1979,
+        "num_parts": 7,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/028-1/4990.jpg"
+    },
+    {
+        "set_num": "03093-1",
+        "name": "The Race to Build It Board Game",
+        "year": 1999,
+        "num_parts": 77,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/03093-1/136623.jpg"
+    },
+    {
+        "set_num": "03-1",
+        "name": "Doors and Fences",
+        "year": 1980,
+        "num_parts": 10,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/03-1/119051.jpg"
+    },
+    {
+        "set_num": "032-1",
+        "name": "Living Room",
+        "year": 1979,
+        "num_parts": 14,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/032-1/1292.jpg"
+    },
+    {
+        "set_num": "033-1",
+        "name": "Farm Animals",
+        "year": 1979,
+        "num_parts": 21,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/033-1/9845.jpg"
+    },
+    {
+        "set_num": "033-2",
+        "name": "Basic Building Set",
+        "year": 1968,
+        "num_parts": 177,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/033-2/3393.jpg"
+    },
+    {
+        "set_num": "04-1",
+        "name": "Propellers and Wheels",
+        "year": 1980,
+        "num_parts": 13,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/04-1/119054.jpg"
+    },
+    {
+        "set_num": "044-1",
+        "name": "Basic Building Set",
+        "year": 1968,
+        "num_parts": 225,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/044-1/104554.jpg"
+    },
+    {
+        "set_num": "049-1",
+        "name": "Windows / Doors & Trees / Bushes",
+        "year": 1969,
+        "num_parts": 27,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/049-1/135653.jpg"
+    },
+    {
+        "set_num": "050-2",
+        "name": "Lighting Device Pack",
+        "year": 1969,
+        "num_parts": 4,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/050-2/4104.jpg"
+    },
+    {
+        "set_num": "051-1",
+        "name": "Assorted Basic Bricks - Red",
+        "year": 1966,
+        "num_parts": 50,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/051-1/4106.jpg"
+    },
+    {
+        "set_num": "052-1",
+        "name": "Assorted Basic Bricks - White",
+        "year": 1966,
+        "num_parts": 50,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/052-1/4112.jpg"
+    },
+    {
+        "set_num": "055-1",
+        "name": "Trees & Bushes",
+        "year": 1966,
+        "num_parts": 25,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/055-1/4131.jpg"
+    },
+    {
+        "set_num": "060-1",
+        "name": "Assorted White Plates",
+        "year": 1966,
+        "num_parts": 15,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/060-1/4154.jpg"
+    },
+    {
+        "set_num": "060-3",
+        "name": "Jumbo Brick School Set",
+        "year": 1968,
+        "num_parts": 60,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/060-3/4153.jpg"
+    },
+    {
+        "set_num": "06-1",
+        "name": "Motor Wires",
+        "year": 1980,
+        "num_parts": 6,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/06-1/119056.jpg"
+    },
+    {
+        "set_num": "061-1",
+        "name": "Five Large Base Plates - Green",
+        "year": 1966,
+        "num_parts": 5,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/061-1/4164.jpg"
+    },
+    {
+        "set_num": "062-1",
+        "name": "Five Large Base Plates - White",
+        "year": 1966,
+        "num_parts": 5,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/062-1/4165.jpg"
+    },
+    {
+        "set_num": "065-1",
+        "name": "Two Garage Door Kits",
+        "year": 1969,
+        "num_parts": 6,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/065-1/4167.jpg"
+    },
+    {
+        "set_num": "066-1",
+        "name": "Basic Building Set",
+        "year": 1968,
+        "num_parts": 407,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/066-1/80073.jpg"
+    },
+    {
+        "set_num": "066-2",
+        "name": "Governor Set",
+        "year": 1968,
+        "num_parts": 407,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/066-2/135658.jpg"
+    },
+    {
+        "set_num": "071-1",
+        "name": "Block Box",
+        "year": 1979,
+        "num_parts": 24,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/071-1/11175.jpg"
+    },
+    {
+        "set_num": "075-1",
+        "name": "Pre-School Set",
+        "year": 1975,
+        "num_parts": 17,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/075-1/10047.jpg"
+    },
+    {
+        "set_num": "0751359483-1",
+        "name": "The Ultimate LEGO Book",
+        "year": 1999,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/0751359483-1/58393.jpg"
+    },
+    {
+        "set_num": "0756668530-1",
+        "name": "Atlantis: Brickmaster",
+        "year": 2010,
+        "num_parts": 157,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/0756668530-1/11758.jpg"
+    },
+    {
+        "set_num": "0756682762-1",
+        "name": "Ninjago: Brickmaster",
+        "year": 2011,
+        "num_parts": 154,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/0756682762-1/17379.jpg"
+    },
+    {
+        "set_num": "080-1",
+        "name": "Basic Building Set with Train",
+        "year": 1967,
+        "num_parts": 712,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/080-1/9464.jpg"
+    },
+    {
+        "set_num": "086-1",
+        "name": "Tub Boat",
+        "year": 1978,
+        "num_parts": 3,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/086-1/13187.jpg"
+    },
+    {
+        "set_num": "088-1",
+        "name": "Super Set",
+        "year": 1969,
+        "num_parts": 615,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/088-1/135236.jpg"
+    },
+    {
+        "set_num": "0906946506-1",
+        "name": "Fabuland: Lionel Lion's New Car",
+        "year": 1984,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": null
+    },
+    {
+        "set_num": "10000549412-1",
+        "name": "Jurassic World - PC DVD",
+        "year": 2015,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/10000549412-1/99457.jpg"
+    },
+    {
+        "set_num": "10002-1",
+        "name": "Railroad Club Car",
+        "year": 2001,
+        "num_parts": 293,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/10002-1/86809.jpg"
+    },
+    {
+        "set_num": "1000229927-1",
+        "name": "Harry Potter: Years 5-7 - PS Vita",
+        "year": 2012,
+        "num_parts": 0,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/1000229927-1/99441.jpg"
+    },
+    {
+        "set_num": "10003-1",
+        "name": "1 x 2 Sand Red Bricks",
+        "year": 2001,
+        "num_parts": 100,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/10003-1/3400.jpg"
+    },
+    {
+        "set_num": "10004-1",
+        "name": "2 x 2 Sand Red Bricks",
+        "year": 2001,
+        "num_parts": 100,
+        "theme": "Star Wars",
+        "sub_theme": "Star Wars",
+        "image_url": "https://cdn.rebrickable.com/media/sets/10004-1/3401.jpg"
+    }
+]
