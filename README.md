@@ -48,8 +48,8 @@
 
 **1. Cloner le projet**
 ```bash
-git clone <url-du-repo>
-cd lego-starwars
+git clone https://github.com/AL68poulain/site-Lego_Projet_1
+cd site-Lego_Projet_1
 ```
 
 **2. Installer les dépendances**
@@ -64,7 +64,7 @@ copy .env.example .env
 php artisan key:generate
 ```
 
-Ouvre `.env` et renseigne ta clé API :
+Ouvre `.env` et renseigne ta clé API : (pas obligatoire mais permet de voir plus de set)
 ```
 REBRICKABLE_API_KEY=cle_api
 ```
@@ -75,7 +75,7 @@ php artisan migrate
 php artisan storage:link
 ```
 
-**5. Seeder (données de test)**
+**5. Seeder **
 
 Les 101 sets Star Wars sont inclus dans le projet (`database/data/lego_sets.json`), aucun appel API nécessaire pour le seeder.
 
